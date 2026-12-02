@@ -1,0 +1,7 @@
+# Triple coincidences DET1-DET2-DET3 with Co-60. theta_det3 = angle of DET3; theta_det1 = orientation of DET1 (third detector)
+theta_det3_deg,theta_det1_deg,time_s,counts,note
+90,90,1800,8,
+180,90,1800,9,
+90,0,1800,3,
+180,0,1800,4,
+90,90,1800,0,background
