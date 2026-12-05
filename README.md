@@ -6,7 +6,7 @@ We measured the γ–γ directional correlation of the 1173/1332 keV cascade of 
 The anisotropy is ε = W(180°)/W(90°) − 1 = 0.080 ± 0.026, 3.1σ above zero and 2.5σ below the finite-size theory value 0.144 for 4 → 2 → 0.
 Every number and figure in the paper's results is produced by the scripts below. The raw data in `data/` are only read, never modified.
 
-## How to run
+## How to run it
 
 ```bash
 pip install -r requirements.txt
