@@ -1,0 +1,272 @@
+{
+  "DET2": {
+    "a": 0.2881639941889613,
+    "a_err": 0.0016260779667091334,
+    "b": -21.860453875687313,
+    "b_err": 3.3013997254737983,
+    "cov_ab": -0.0051926991247805004,
+    "n_replicas": 2000,
+    "lines": [
+      {
+        "source": "Na22",
+        "E_lit": 511.0,
+        "resolved": true,
+        "rebin_channels": 32,
+        "peak_height_counts_per_channel": 17.369391025641026,
+        "background_left": [
+          1551.5,
+          3.4166666666666665
+        ],
+        "background_right": [
+          2383.5,
+          1.6979166666666667
+        ],
+        "halfprom_width_keV": 66.28894218806437,
+        "channel": 1849.1569544468075,
+        "channel_err": 2.976730383706152,
+        "channel_err_analytic": 1.1882726145154074,
+        "left_ch": 1735.2226048085056,
+        "right_ch": 1969.1191533999754,
+        "net_counts": 3324.0029296875,
+        "gross_counts": 3978.0,
+        "E": 511.0,
+        "E_err": 0.0,
+        "n_replicas": 2000,
+        "fwhm_ch": 233.8965485914698,
+        "fwhm_ch_err": 9.584143773865456,
+        "FWHM_keV": 67.40056366913042,
+        "FWHM_keV_err": 2.787255662332554,
+        "resolution_pct": 13.189934181825915,
+        "resolution_pct_err": 0.5454512059359206
+      },
+      {
+        "source": "Na22",
+        "E_lit": 1274.537,
+        "resolved": true,
+        "rebin_channels": 64,
+        "peak_height_counts_per_channel": 1.65625,
+        "background_left": [
+          3999.5,
+          0.40625
+        ],
+        "background_right": [
+          5791.5,
+          0.15625
+        ],
+        "halfprom_width_keV": 136.6110787266187,
+        "channel": 4498.818311858853,
+        "channel_err": 14.600316327912628,
+        "channel_err_analytic": 5.6483448752047885,
+        "left_ch": 4261.800518134715,
+        "right_ch": 4747.117834394904,
+        "net_counts": 660.8021763392857,
+        "gross_counts": 824.0,
+        "E": 1274.5370000000003,
+        "E_err": 0.0,
+        "n_replicas": 2000,
+        "fwhm_ch": 485.3173162601888,
+        "fwhm_ch_err": 43.78498740629379,
+        "FWHM_keV": 139.85097630260336,
+        "FWHM_keV_err": 12.3131469595169,
+        "resolution_pct": 10.972688615756416,
+        "resolution_pct_err": 0.9660878389185169
+      },
+      {
+        "source": "Co60",
+        "E_lit": 1173.228,
+        "resolved": false,
+        "rebin_channels": 16,
+        "peak_height_counts_per_channel": 152.64030612244898,
+        "background_left": [
+          3767.5,
+          131.375
+        ],
+        "background_right": [
+          6119.5,
+          1.6041666666666667
+        ],
+        "halfprom_width_keV": 98.76447194897155,
+        "channel": 4102.125690392919,
+        "channel_err": 6.5017818799734135,
+        "channel_err_analytic": 0.7368261839014247,
+        "left_ch": 3902.193281564941,
+        "right_ch": 4327.5,
+        "net_counts": 49868.23467173328,
+        "gross_counts": 97554.0,
+        "E": 1160.2244697330866,
+        "E_err": 4.011265504662189,
+        "n_replicas": 2000
+      },
+      {
+        "source": "Co60",
+        "E_lit": 1332.492,
+        "resolved": false,
+        "rebin_channels": 16,
+        "peak_height_counts_per_channel": 150.63194444444446,
+        "background_left": [
+          3767.5,
+          131.375
+        ],
+        "background_right": [
+          6119.5,
+          1.6041666666666667
+        ],
+        "halfprom_width_keV": 62.546142942036255,
+        "channel": 4575.083347527426,
+        "channel_err": 8.852666306116657,
+        "channel_err_analytic": 0.7509471028410548,
+        "left_ch": 4327.5,
+        "right_ch": 4820.487538767838,
+        "net_counts": 57068.82368285856,
+        "gross_counts": 99899.0,
+        "E": 1296.5138372952197,
+        "E_err": 4.96806430594768,
+        "n_replicas": 2000
+      }
+    ]
+  },
+  "DET3": {
+    "a": 0.18836763427009234,
+    "a_err": 0.0005820674709589188,
+    "b": -42.81180400693893,
+    "b_err": 1.9695830459400043,
+    "cov_ab": -0.001085900028574785,
+    "n_replicas": 2000,
+    "lines": [
+      {
+        "source": "Na22",
+        "E_lit": 511.0,
+        "resolved": true,
+        "rebin_channels": 32,
+        "peak_height_counts_per_channel": 15.764274691358025,
+        "background_left": [
+          2447.5,
+          1.3020833333333333
+        ],
+        "background_right": [
+          3311.5,
+          0.9791666666666666
+        ],
+        "halfprom_width_keV": 43.87000484349176,
+        "channel": 2940.0581801269095,
+        "channel_err": 3.4487804416132164,
+        "channel_err_analytic": 1.219879384279369,
+        "left_ch": 2821.0696202531644,
+        "right_ch": 3054.43216080402,
+        "net_counts": 2755.3287217881943,
+        "gross_counts": 3016.0,
+        "E": 511.0,
+        "E_err": 0.0,
+        "n_replicas": 2000,
+        "fwhm_ch": 233.36254055085556,
+        "fwhm_ch_err": 10.945345581763048,
+        "FWHM_keV": 43.957949690823156,
+        "FWHM_keV_err": 2.0641077825523526,
+        "resolution_pct": 8.602338491354825,
+        "resolution_pct_err": 0.4039349868008518
+      },
+      {
+        "source": "Na22",
+        "E_lit": 1274.537,
+        "resolved": true,
+        "rebin_channels": 64,
+        "peak_height_counts_per_channel": 1.6669146825396826,
+        "background_left": [
+          6367.5,
+          0.2552083333333333
+        ],
+        "background_right": [
+          7711.5,
+          0.15625
+        ],
+        "halfprom_width_keV": 74.57337514888928,
+        "channel": 6993.498692657829,
+        "channel_err": 12.16381348845359,
+        "channel_err_analytic": 4.730802716431822,
+        "left_ch": 6807.994041170097,
+        "right_ch": 7189.541255605382,
+        "net_counts": 522.2582697792659,
+        "gross_counts": 602.0,
+        "E": 1274.537,
+        "E_err": 0.0,
+        "n_replicas": 2000,
+        "fwhm_ch": 381.54721443528433,
+        "fwhm_ch_err": 35.54001473245344,
+        "FWHM_keV": 71.87114614551814,
+        "FWHM_keV_err": 6.624018557319959,
+        "resolution_pct": 5.6390003699789135,
+        "resolution_pct_err": 0.5197195967884776
+      },
+      {
+        "source": "Co60",
+        "E_lit": 1173.228,
+        "resolved": true,
+        "rebin_channels": 16,
+        "peak_height_counts_per_channel": 108.36793785310735,
+        "background_left": [
+          6039.5,
+          29.5
+        ],
+        "background_right": [
+          7927.5,
+          1.0833333333333333
+        ],
+        "halfprom_width_keV": 66.08516202915672,
+        "channel": 6453.533187248986,
+        "channel_err": 2.4475855121457677,
+        "channel_err_analytic": 0.6031901368311797,
+        "left_ch": 6275.137677780368,
+        "right_ch": 6631.463326605316,
+        "net_counts": 31701.3061440678,
+        "gross_counts": 39985.0,
+        "E": 1172.8249751586814,
+        "E_err": 2.0342620812746715,
+        "n_replicas": 2000,
+        "fwhm_ch": 356.3256488249481,
+        "fwhm_ch_err": 8.643736162360659,
+        "FWHM_keV": 67.12021949891118,
+        "FWHM_keV_err": 1.6431315229224408,
+        "resolution_pct": 5.72098684133955,
+        "resolution_pct_err": 0.14005219129806318
+      },
+      {
+        "source": "Co60",
+        "E_lit": 1332.492,
+        "resolved": true,
+        "rebin_channels": 16,
+        "peak_height_counts_per_channel": 97.28389830508475,
+        "background_left": [
+          6039.5,
+          29.5
+        ],
+        "background_right": [
+          7927.5,
+          1.0833333333333333
+        ],
+        "halfprom_width_keV": 69.80004632088331,
+        "channel": 7293.667395780653,
+        "channel_err": 2.7734990827026555,
+        "channel_err_analytic": 0.6355327811108283,
+        "left_ch": 7103.625379502749,
+        "right_ch": 7487.482999168437,
+        "net_counts": 29660.254237288136,
+        "gross_counts": 33729.0,
+        "E": 1331.079068489168,
+        "E_err": 2.5215215110440843,
+        "n_replicas": 2000,
+        "fwhm_ch": 383.8576196656886,
+        "fwhm_ch_err": 11.125577489381746,
+        "FWHM_keV": 72.30635171297465,
+        "FWHM_keV_err": 2.1098520414691615,
+        "resolution_pct": 5.426400437148939,
+        "resolution_pct_err": 0.15833881490239052
+      }
+    ]
+  },
+  "method": {
+    "N_MC": 2000,
+    "seed": 12345,
+    "smoothing_bins_for_background": 5,
+    "note": "direct FWHM at half the net height above a local linear background; no line-shape fit"
+  }
+}
