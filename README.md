@@ -58,7 +58,7 @@ Results are written as JSON to `results/` and figures as PDF and PNG to `figures
 
 ## Conventions
 
-* DET2 is the fixed detector, DET3 rotates on the angular table, DET1 is the third detector used for triple coincidences.
+* DET2 is the fixed detector, DET3 rotates on the angular table, DET1 is the third detector used for triple coincidences only.
 * Uncertainties on counts are Poisson (√N). Spectrum centroid and FWHM uncertainties come from 2000 Poisson replicas of each spectrum (every channel resampled, the whole analysis and calibration repeated); the analytic centroid error √(Σ(x−c)²y)/N_net is stored for comparison.
 * MCA acquisition times are the real times recorded in the status block of each `.mca` file.
 * Delay settings are given in the dial units of the ORTEC 551 SCA (0.1–1.1 µs range, 0.1 µs per dial unit). The 1–11 µs range is excluded: it would give τ = 0.95 µs, longer than the 0.5 µs SCA output pulses seen on the oscilloscope.
