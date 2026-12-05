@@ -1,0 +1,11 @@
+# Co-60 coincidence counts DET2 (fixed) - DET3 (rotating), distance 8.4 cm, no background subtracted in the source sheet
+theta_deg,time_s,counts
+90,1633,2006
+180,1500,1972
+270,1620,1994
+240,1500,1859
+210,1500,1940
+150,1500,1956
+120,1500,1852
+230,600,753
+130,600,758

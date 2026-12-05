@@ -1,0 +1,9 @@
+# Singles counts, 60 s each. source: Na22 or Co60. detector role: DET2 fixed, DET3 rotating, DET1 = third detector (C)
+source,detector,time_s,counts
+Na22,DET2,60,1258
+Na22,DET3,60,1574
+Co60,DET2,60,28760
+Co60,DET2,60,81199
+Co60,DET3,60,19272
+Co60,DET3,60,100097
+Co60,DET1,60,14042
